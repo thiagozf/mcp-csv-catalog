@@ -1,0 +1,10 @@
+[project]
+name = "mcp-csv-catalog"
+version = "0.1.0"
+description = "A simple MCP server for educational purposes"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["duckdb>=1.4.1", "fastmcp>=2.13.0.2"]
+
+[tool.ruff]
+select = ["I"]

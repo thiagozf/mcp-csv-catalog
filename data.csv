@@ -1,0 +1,12 @@
+product_id,product_name,category,price,in_stock,description
+1,Laptop,Electronics,1200.00,1,"High-performance laptop with 16GB RAM and 512GB SSD"
+2,Smartphone,Electronics,800.00,1,"Latest model with advanced camera features"
+3,T-shirt,Apparel,25.00,1,"100% cotton, available in various colors"
+4,Jeans,Apparel,60.00,0,"Slim-fit denim jeans"
+5,Coffee Maker,Home & Kitchen,80.00,1,"12-cup programmable coffee maker"
+6,Blender,Home & Kitchen,45.00,1,"High-speed blender for smoothies and more"
+7,Running Shoes,Footwear,100.00,1,"Lightweight and comfortable for daily runs"
+8,Backpack,Accessories,50.00,0,"Durable and spacious for travel or daily use"
+9,Desk Chair,Furniture,150.00,1,"Ergonomic chair with lumbar support"
+10,Monitor,Electronics,300.00,1,"27-inch 4K UHD monitor for crisp visuals"
+
